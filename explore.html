@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090d16" /><title>Explore — ByteHarbor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="ByteHarbor home"><span class="brand-mark"><span></span><span></span><span></span></span><span>byte<span class="brand-light">harbor</span><i>.</i></span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation"><a class="nav-link active" href="explore.html">Explore</a><a class="nav-link" href="categories.html">Categories</a><a class="nav-link" href="how-it-works.html">How it works</a></nav>
+    <div class="header-actions"><a class="submit-link" href="submit.html">Submit a tool <span>↗</span></a></div>
+    <button class="mobile-menu" id="mobileMenu" type="button" aria-label="Open navigation" aria-controls="mainNav" aria-expanded="false"><span></span><span></span></button>
+  </header>
+  <main>
+    <section class="library-section wrap inner-page">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> THE COLLECTION</div><h2>Find your next <span class="gradient-text">go-to tool.</span></h2><p>A growing collection of practical desktop software.</p></div><div class="library-count"><span class="count-dot"></span><span id="resultCount">05</span> LISTINGS</div></div>
+      <div class="library-toolbar"><label class="search-box" for="searchInput"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Search software, categories, or features..." autocomplete="off" /><kbd>⌘ K</kbd></label><label class="sort-control"><span>SORT BY</span><select id="sortSelect" aria-label="Sort software"><option value="featured">Featured</option><option value="name">Name A–Z</option><option value="category">Category</option></select><span class="select-chevron">⌄</span></label></div>
+      <div class="filter-row"><div class="filter-list" role="group" aria-label="Filter by category"><button class="filter-chip active" type="button" data-category="All">All software <span>05</span></button><button class="filter-chip" type="button" data-category="Media">Media</button><button class="filter-chip" type="button" data-category="Productivity">Productivity</button><button class="filter-chip" type="button" data-category="Creative">Creative</button><button class="filter-chip" type="button" data-category="Developer tools">Developer tools</button></div><span class="filter-note"><span class="tiny-shield">◇</span> Early collection · More tools in the workshop</span></div>
+      <div class="software-grid" id="softwareGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><div class="empty-icon">⌕</div><h3>No tools found</h3><p>Try a different search or switch to another category.</p><button class="button button-quiet" id="resetFilters" type="button">Reset filters</button></div>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><a class="brand footer-brand" href="index.html"><span class="brand-mark"><span></span><span></span><span></span></span><span>byte<span class="brand-light">harbor</span><i>.</i></span></a><span class="footer-copy">© <span id="year"></span> ByteHarbor.</span><div class="footer-links"><a href="explore.html">Library</a><a href="submit.html">Submit</a><a href="how-it-works.html">About</a></div></footer>
+  <script src="app.js"></script>
+</body>
+</html>
