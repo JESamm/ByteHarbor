@@ -1,67 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width, initial_scale=1"/>
-    <meta name="theme_color" content="#090d16"/>
-    <meta name="description" content="ByteHarbor is a clean, curated home for useful desktop software and independent tools."/>
-    <title>ByteHarbor - Software worth keeping</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com"/>
-    <link rel="preconncet" href="https://fonts.gstatic.com" crossorigin/>
-    <link href="https://fonts.googleapis.com/css2?familiy=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
-    <link rel="stylesheet" href="styles.css"/>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090d16" />
+  <meta name="description" content="ByteHarbor is a clean, curated home for useful desktop software and independent tools." />
+  <title>ByteHarbor — Software worth keeping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <div class="ambient ambient-one"></div>
-    <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
 
-    <header class="site-header">
-        <a class="brand" href="#top" aria-label="ByteHarbor home">
-            <span class="brand-mark"><span></span><span></span><span></span></span>
-            <span>byte<span class="brand-light">harbor</span><i>.</i></span> 
-        </a>
-        <nav class="main-nav" aria-label="main navigation">
-            <a class="nav-link active" href="#explore">Explore</a>
-            <a class="nav-link" href="#categories">Categories</a>
-            <a class="nav-link" href="#how-it-works">How it works</a>
-        </nav>
-        <div class="header-actions">
-            <span class="trust-pill"><span class="pulse-dot"></span>Independent software</span>
-            <a class="submit-link" href="mailto:hello@byteharbor.example?subject=software%submission">Submit a tool</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="ByteHarbor home">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>byte<span class="brand-light">harbor</span><i>.</i></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-link" href="explore.html">Explore</a>
+      <a class="nav-link" href="categories.html">Categories</a>
+      <a class="nav-link" href="how-it-works.html">How it works</a>
+    </nav>
+    <div class="header-actions">
+      <span class="trust-pill"><span class="pulse-dot"></span> Independent software</span>
+      <a class="submit-link" href="mailto:hello@byteharbor.example?subject=Software%20submission">Submit a tool <span>↗</span></a>
+    </div>
+    <button class="mobile-menu" id="mobileMenu" type="button" aria-label="Open navigation" aria-controls="mainNav" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE SOFTWARE SHELF, REIMAGINED</div>
+        <h1>Good software.<br /><span class="gradient-text">Zero clutter.</span></h1>
+        <p class="hero-intro">Useful tools for people who like getting things done. Discover, inspect, and download software without digging through a maze of sketchy buttons.</p>
+        <div class="hero-cta-row">
+          <a class="button button-primary" href="explore.html">Explore the library <span>↓</span></a>
+          <a class="text-link" href="how-it-works.html">How ByteHarbor works <span>↗</span></a>
         </div>
-        <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation" aria-expanded="false"><span><span></span></span></button>
-    </header>
+        <div class="hero-proof">
+          <div class="proof-avatars"><span>BH</span><span>CF</span><span>+</span></div>
+          <div><strong>A home for independent tools</strong><small>Clear details. Straightforward downloads.</small></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative software library illustration">
+        <div class="visual-grid"></div>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-glow"></div>
+        <div class="floating-tag tag-top"><span class="tag-icon green">✓</span><span><b>Clean by design</b><small>No confusing download maze</small></span></div>
+        <div class="floating-tag tag-bottom"><span class="tag-icon purple">⌘</span><span><b>Tools with purpose</b><small>Built for everyday workflows</small></span></div>
+        <div class="app-window">
+          <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>BYTEHARBOR / LIBRARY</span><span class="window-lock">✳</span></div>
+          <div class="window-content">
+            <div class="window-kicker">FEATURED TOOL</div>
+            <div class="window-product-row"><div class="window-app-icon">BH<span>⌁</span></div><div><b>ByteHarbor Library</b><small>Independent software</small></div><span class="window-arrow">↗</span></div>
+            <div class="fake-progress"><span></span></div>
+            <div class="window-meta"><span>VERSION <b>PREVIEW</b></span><span>STATUS <b class="status-preview">WORKSHOP</b></span></div>
+            <div class="window-terminal"><span class="terminal-green">$</span> clipforge --ready<br /><span class="terminal-muted">› Your media workflow, simplified.</span><span class="terminal-cursor"></span></div>
+          </div>
+        </div>
+        <div class="visual-caption"><span class="caption-spark">✳</span> DISCOVER YOUR NEXT FAVORITE TOOL</div>
+      </div>
+    </section>
 
-    <main id="top">
-        <section class="hero wrap">
-            <div class="hero-copy">
-                <div class="eyebrow"><span class="eyebrow-line"></span>THE SOFTWARE SHELF, REIMAGINED</div>
-                <h1>Good software.<br /><span class="gradient-text">Zero clutter.</span></h1>
-                <p class="hero-intro">Useful tools for people foe people who like getting things done. Discover, inspect, and download software without digging through a maze of sketchy buttons.</p>
-                <div class="hero-cta-row">
-                    <a class="button button-primary" href="#explore">Explore our library</a>
-                    <a class="text-link" href="#how-it-works">How ByteHarbor works</a>
-                </div>
-                <div class="hero-proof">
-                    <div class="proof-avatars"><span>BH</span><span>CF</span><span>+</span></div>
-                    <div><strong>A home for independent tools</strong><small>Clear details. Straightforward downloads.</small></div>
-                </div>
-            </div>
-            <div class="hero-visual" aria-label="Decorative software library illustration">
-                <div class="visual-grid"></div>
-                <div class="orbit orbit-a"></div>
-                <div class="hero-glow"></div>
-                <div class="floating-tag tag-top"><span class="tag-icon green"></span><span><small>No confusing download maze.</small></span></div>
-                <div class="floating-tag tag-bottom"><span class="tag-icon purple">⌘</span><span><b>Tools with purpose.</b><small>Build for everyday workflows</small></span></div>
-                <div class="app-window">
-                    <div class="window-kicker">FEATURED TOOL</div>
-                    <div class="window-product-row">
-                        <div class="window-app-icon">CF</div>
-                        <div><b>ClipForge</b><small>Video utility . Desktop</small></div><span class="window-arrow">*</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
+    <section class="trust-strip wrap" aria-label="Platform qualities">
+      <div><span class="strip-icon">◈</span><span><b>Clear listings</b><small>Know what you're getting</small></span></div>
+      <div><span class="strip-icon">↧</span><span><b>Direct downloads</b><small>No link-hopping</small></span></div>
+      <div><span class="strip-icon">⌁</span><span><b>Version details</b><small>Builds and updates, visible</small></span></div>
+      <div><span class="strip-icon">◎</span><span><b>Human-first</b><small>Made for real workflows</small></span></div>
+    </section>
+
+    <section class="closing-cta wrap"><div class="closing-pattern"></div><div class="closing-content"><div class="eyebrow"><span class="eyebrow-line"></span> BUILDING THE BETTER SOFTWARE SHELF</div><h2>Got a tool worth<br />sharing?</h2><p>Independent developers and curious builders are welcome here.</p><a class="button button-light" href="submit.html">Submit your software <span>↗</span></a></div><div class="closing-stamp"><span>BUILT FOR</span><b>THE<br />CURIOUS.</b><i>BH / 001</i></div></section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark"><span></span><span></span><span></span></span><span>byte<span class="brand-light">harbor</span><i>.</i></span></a>
+    <span class="footer-copy">© <span id="year"></span> ByteHarbor. A growing shelf of useful software.</span>
+    <div class="footer-links"><a href="explore.html">Library</a><a href="submit.html">Submit</a><a href="how-it-works.html">About</a></div>
+  </footer>
+
+  <script src="app.js"></script>
 </body>
 </html>
